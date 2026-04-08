@@ -1,0 +1,306 @@
+# 等级评审指标体系示例数据
+# 参照中国三级医院评审标准框架
+
+chapters:
+  - id: "ch1"
+    name: "第一章 医疗质量"
+    category: "医疗质量"
+    weight: 1.0
+    methods: ["现场检查", "数据查阅", "人员访谈"]
+    sections:
+      - id: "ch1s1"
+        name: "第一节 制度建设"
+        category: "医疗质量-制度建设"
+        weight: 1.0
+        indicators:
+          - id: "1.1.1"
+            name: "住院患者死亡率"
+            category: "医疗质量-死亡类指标"
+            weight: 2.0
+            is_key: true
+            methods: ["数据提取", "病历抽查"]
+            questions:
+              - "本科室近3年住院患者死亡率是多少？与同级医院相比处于什么水平？"
+              - "针对住院患者死亡，科室有哪些质量改进措施？"
+              - "死亡病例讨论制度执行情况如何？"
+              - "是否存在漏报或瞒报死亡病例的情况？"
+          - id: "1.1.2"
+            name: "院内感染发生率"
+            category: "医疗质量-感染类指标"
+            weight: 2.0
+            is_key: true
+            methods: ["监测数据", "现场检查"]
+            questions:
+              - "本科室院内感染发生率是多少？"
+              - "院内感染病例上报流程是什么？"
+              - "如何预防术后切口感染？"
+          - id: "1.1.3"
+            name: "手术并发症发生率"
+            category: "医疗质量-手术类指标"
+            weight: 1.5
+            is_key: false
+            methods: ["病历检查", "手术记录查阅"]
+            questions:
+              - "本科室手术并发症发生率是多少？"
+              - "手术风险评估制度执行情况如何？"
+              - "术后并发症登记上报流程是什么？"
+
+      - id: "ch1s2"
+        name: "第二节 病历质量"
+        category: "医疗质量-病历质量"
+        weight: 1.0
+        indicators:
+          - id: "1.2.1"
+            name: "病历书写合格率"
+            category: "医疗质量-病历质量"
+            weight: 1.5
+            is_key: true
+            methods: ["病历抽查", "信息系统核查"]
+            questions:
+              - "病历书写及时性要求是什么？24小时入院记录完成率是多少？"
+              - "病历内容完整性（主诉、现病史、诊断、治疗方案）如何保证？"
+              - "哪些环节容易出现病历缺陷？"
+          - id: "1.2.2"
+            name: "病历归档率"
+            category: "医疗质量-病历质量"
+            weight: 1.0
+            is_key: false
+            methods: ["信息系统核查"]
+            questions:
+              - "病历归档时限要求是什么？"
+              - "未能及时归档的原因有哪些？"
+          - id: "1.2.3"
+            name: "知情同意书签署率"
+            category: "医疗质量-知情同意"
+            weight: 1.5
+            is_key: true
+            methods: ["病历抽查"]
+            questions:
+              - "手术知情同意书签署流程是什么？"
+              - "紧急情况下如何处理知情同意？"
+              - "患者拒绝治疗时的处理流程？"
+
+  - id: "ch2"
+    name: "第二章 护理质量"
+    category: "护理质量"
+    weight: 1.0
+    methods: ["现场检查", "数据查阅", "人员访谈"]
+    sections:
+      - id: "ch2s1"
+        name: "第一节 护理管理"
+        category: "护理质量-护理管理"
+        weight: 1.0
+        indicators:
+          - id: "2.1.1"
+            name: "护理文书合格率"
+            category: "护理质量-护理文书"
+            weight: 1.5
+            is_key: true
+            methods: ["护理记录抽查"]
+            questions:
+              - "护理文书书写规范是什么？"
+              - "体温单、护理记录单填写常见问题有哪些？"
+              - "如何监督护理文书质量？"
+          - id: "2.1.2"
+            name: "护理不良事件上报率"
+            category: "护理质量-安全管理"
+            weight: 2.0
+            is_key: true
+            methods: ["不良事件系统核查", "访谈"]
+            questions:
+              - "护理不良事件分级标准是什么？"
+              - "跌倒/坠床、压疮等不良事件上报流程？"
+              - "近一年发生了哪些护理不良事件？整改措施？"
+          - id: "2.1.3"
+            name: "护理满意度"
+            category: "护理质量-满意度"
+            weight: 1.0
+            is_key: false
+            methods: ["满意度调查"]
+            questions:
+              - "住院患者护理满意度调查结果如何？"
+              - "患者投诉主要集中哪些方面？"
+
+      - id: "ch2s2"
+        name: "第二节 护理安全"
+        category: "护理质量-护理安全"
+        weight: 1.0
+        indicators:
+          - id: "2.2.1"
+            name: "身份识别正确率"
+            category: "护理质量-身份识别"
+            weight: 2.0
+            is_key: true
+            methods: ["现场观察", "访谈"]
+            questions:
+              - "患者身份识别制度是什么？双向核对执行情况？"
+              - "腕带佩戴率是多少？"
+          - id: "2.2.2"
+            name: "用药错误发生率"
+            category: "护理质量-用药安全"
+            weight: 1.5
+            is_key: true
+            methods: ["用药记录核查", "不良事件系统"]
+            questions:
+              - "用药查对制度执行情况如何？"
+              - "高危药品管理规范是什么？"
+          - id: "2.2.3"
+            name: "跌倒发生率"
+            category: "护理质量-跌倒预防"
+            weight: 1.0
+            is_key: false
+            methods: ["监测数据", "病历核查"]
+            questions:
+              - "跌倒风险评估工具是什么？"
+              - "高危跌倒患者有哪些预防措施？"
+
+  - id: "ch3"
+    name: "第三章 感染管理"
+    category: "感染管理"
+    weight: 1.0
+    methods: ["现场检查", "监测数据", "人员访谈"]
+    sections:
+      - id: "ch3s1"
+        name: "第一节 院感监测"
+        category: "感染管理-院感监测"
+        weight: 1.0
+        indicators:
+          - id: "3.1.1"
+            name: "院感漏报率"
+            category: "感染管理-院感监测"
+            weight: 2.0
+            is_key: true
+            methods: ["监测数据核查", "病历抽查"]
+            questions:
+              - "院感病例定义和诊断标准是什么？"
+              - "院感漏报的主要原因有哪些？"
+              - "如何提高院感病例上报率？"
+          - id: "3.1.2"
+            name: "手卫生依从率"
+            category: "感染管理-手卫生"
+            weight: 2.0
+            is_key: true
+            methods: ["现场观察", "监测数据"]
+            questions:
+              - "手卫生五大时机是什么？"
+              - "手卫生依从率目前是多少？"
+              - "如何提高手卫生依从性？"
+          - id: "3.1.3"
+            name: "ICU器械相关感染率"
+            category: "感染管理-器械相关感染"
+            weight: 1.5
+            is_key: true
+            methods: ["监测数据"]
+            questions:
+              - "呼吸机相关肺炎（VAP）发生率是多少？"
+              - "中心静脉导管相关血流感染（CRBSI）发生率是多少？"
+              - "器械相关感染预防Bundle措施是什么？"
+
+      - id: "ch3s2"
+        name: "第二节 消毒隔离"
+        category: "感染管理-消毒隔离"
+        weight: 1.0
+        indicators:
+          - id: "3.2.1"
+            name: "消毒液配置合格率"
+            category: "感染管理-消毒隔离"
+            weight: 1.0
+            is_key: false
+            methods: ["现场检测", "记录查阅"]
+            questions:
+              - "常用消毒液浓度配置标准是什么？"
+              - "如何监测消毒液有效性？"
+          - id: "3.2.2"
+            name: "医疗废物处置合格率"
+            category: "感染管理-废物处置"
+            weight: 1.5
+            is_key: true
+            methods: ["现场检查", "记录查阅"]
+            questions:
+              - "医疗废物分类标准是什么？"
+              - "医疗废物暂存点管理要求？"
+          - id: "3.2.3"
+            name: "一次性物品使用管理"
+            category: "感染管理-一次性物品"
+            weight: 1.0
+            is_key: false
+            methods: ["现场检查", "记录查阅"]
+            questions:
+              - "一次性医疗物品使用后如何处理？"
+              - "是否存在重复使用一次性物品的情况？"
+
+  - id: "ch4"
+    name: "第四章 医政管理"
+    category: "医政管理"
+    weight: 1.0
+    methods: ["现场检查", "数据查阅", "人员访谈"]
+    sections:
+      - id: "ch4s1"
+        name: "第一节 医疗核心制度"
+        category: "医政管理-核心制度"
+        weight: 1.0
+        indicators:
+          - id: "4.1.1"
+            name: "危急值响应时限"
+            category: "医政管理-危急值"
+            weight: 2.0
+            is_key: true
+            methods: ["信息系统核查", "病历抽查"]
+            questions:
+              - "危急值项目清单有哪些？"
+              - "危急值通知到处置的时限要求是什么？"
+              - "危急值漏报/迟报的原因分析？"
+          - id: "4.1.2"
+            name: "输血安全核查率"
+            category: "医政管理-输血安全"
+            weight: 2.0
+            is_key: true
+            methods: ["输血记录核查", "现场访谈"]
+            questions:
+              - "输血前核查流程是什么？"
+              - "输血不良反应处理流程？"
+              - "自体输血开展情况？"
+          - id: "4.1.3"
+            name: "药品不良反应上报率"
+            category: "医政管理-药品安全"
+            weight: 1.5
+            is_key: true
+            methods: ["监测数据", "病历核查"]
+            questions:
+              - "药品不良反应上报流程是什么？"
+              - "新的和严重药品不良反应定义是什么？"
+
+      - id: "ch4s2"
+        name: "第二节 依法执业"
+        category: "医政管理-依法执业"
+        weight: 1.0
+        indicators:
+          - id: "4.2.1"
+            name: "处方合格率"
+            category: "医政管理-处方管理"
+            weight: 1.5
+            is_key: true
+            methods: ["处方点评", "信息系统核查"]
+            questions:
+              - "处方点评制度执行情况如何？"
+              - "抗菌药物处方比例是多少？"
+              - "辅助用药管理措施？"
+          - id: "4.2.2"
+            name: "多点执业备案情况"
+            category: "医政管理-人员管理"
+            weight: 1.0
+            is_key: false
+            methods: ["名册核查", "备案系统"]
+            questions:
+              - "科室有哪些医师进行多点执业备案？"
+              - "外院专家会诊流程是什么？"
+          - id: "4.2.3"
+            name: "技术准入执行情况"
+            category: "医政管理-技术准入"
+            weight: 1.5
+            is_key: true
+            methods: ["审批文件核查", "现场检查"]
+            questions:
+              - "科室开展了哪些新技术新项目？"
+              - "新技术伦理审查和准入流程？"
+              - "限制类医疗技术备案情况？"
